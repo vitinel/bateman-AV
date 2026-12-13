@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-12-12T19:31:56Z",
+ "generated_at": "2026-12-13T18:59:32Z",
  "days": [
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "category": "ai",
+     "title": "Nvidia navrhuje top-level adresář pro AI agenty, BcacheFS kompletně v Rustu",
+     "summary": "Intel ohlásil otevřený formát komprese textur TSNC, týden v KDE nejen o animacích pro dlaždice, vývojová verze Wine 12.0-rc2 opravuje tři desítky chyb, vyšel engine Godot 4.8 s řadou vylepšení.",
+     "source": "Root.cz",
+     "url": "https://www.root.cz/clanky/nvidia-navrhuje-top-level-adresar-pro-ai-agenty-bcachefs-kompletne-v-rustu/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-12T23:00:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Tenký iPhone Air možná skončí po druhé generaci. Nástupce dostane dva fotoaparáty a úspornější čip",
+     "summary": "Druhá generace tenkého iPhonu Air pravděpodobně dorazí až na jaře roku 2027 • Novinka nabídne dva zadní fotoaparáty, větší baterii a modernější procesor A20 • Kvůli slabým prodejům první generace však Apple údajně zvažuje ukončení celé řady",
+     "source": "Živě.cz",
+     "url": "https://mobilmania.zive.cz/clanky/tenky-iphone-air-mozna-skonci-po-druhe-generaci-nastupce-dostane-dva-fotoaparaty-a-uspornejsi-cip/sc-3-a-1365888/default.aspx",
+     "published_at": "2026-12-13T15:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Sankcím navzdory. Americké AI čipy proudí do Číny přes jihovýchodní Asii",
+     "summary": "Spojené státy už několik let blokují vývoz nejvýkonnějších procesorů do Číny. Čipy, které se využívají zejména v oblasti umělé inteligence, nechce Washington Pekingu poskytnout, aby zpomalil čínský vývoj špičkových technologií. Země jihovýchodní Asie to proměnilo v obří uzly výpočetní techniky.",
+     "source": "iROZHLAS",
+     "url": "https://www.irozhlas.cz/veda-technologie/technologie/sankcim-navzdory-americke-ai-cipy-proudi-do-ciny-pres-jihovychodni-asii_2612130647_elev",
+     "published_at": "2026-12-13T05:47:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-12",
    "items": [
@@ -66,41 +98,6 @@
       "CzechCrunch",
       "Živě.cz"
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "items": [
-    {
-     "category": "ai",
-     "title": "Ondřej Vlček posílá další půlmiliardu na paliativní péči. Pomohly peníze z prodeje Aisle",
-     "summary": "Po nedávném prodeji kyberbezpečnostní společnosti Aisle věnuje její spoluzakladatel Ondřej Vlček do Nadace rodiny Vlčkových dalších 500 milionů Kč. Celkem rodina v penězích a dalším majetku do nadace vložila už téměř 2,8 miliardy. Díky tomu hodlá vedle dokončení Centra dětské podpůrné péče v pražské usedlosti Cibulka vybudovat a darovat nové lůžkové zařízení organizaci Cesta domů.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/ondrej-vlcek-posila-dalsi-pulmiliardu-na-paliativni-peci-pomohly-penize-z-prodeje-aisle/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-10T09:37:03Z",
-     "coverage": [
-      "CzechCrunch",
-      "Lupa.cz"
-     ]
-    },
-    {
-     "category": "security",
-     "title": "V Česku se šíří nebezpečný trik v prohlížeči Chrome. Stojí za ním hackeři z Číny",
-     "summary": "V České republice řádí další skupina kybernetických útočníků s vazbami na Čínu. To je dlouhodobý problém, na který upozorňují bezpečnostní složky včetně BIS. Nyní došlo k odhalení skupiny pojmenované CopperDragon působící v celé Evropě i u nás.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/v-cesku-se-siri-nebezpecny-trik-v-prohlizeci-chrome-stoji-za-nim-hackeri-z-ciny/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-10T17:51:03Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "České státní weby znovu pod útokem. Nejedou Portál občana ani eDoklady",
-     "summary": "Necelé dva týdny po hacknutí webů státní správy se český eGovernment potýká s další vlnou kyberútoků. Dnes odpoledne neznámí pachatelé napadli Finanční správu, ta pak z preventivních důvodů omezila jejich přístupnost. Provoz se zpomalil, ale neomezil.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/ceske-statni-weby-znovu-pod-utokem-nejedou-portal-obcana-ani-edoklady/sc-3-a-244946/default.aspx",
-     "published_at": "2026-12-10T17:30:00Z",
-     "coverage": []
     }
    ]
   }

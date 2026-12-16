@@ -1,22 +1,10 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T00:16:15Z",
+ "generated_at": "2026-12-16T15:19:33Z",
  "days": [
   {
    "date": "2026-12-16",
    "items": [
-    {
-     "category": "security",
-     "title": "Skydive v ChatGPT je hlasové ovládání počítače, o jakém jsme vždy snili. Má jen dva háčky: cenu a dostupnost",
-     "summary": "Skydive v ChatGPT pro macOS kliká, píše a přepíná aplikace na povel. • Místo screenshotů sleduje živé video plochy, je 10× rychlejší, než dosavadní technologie. • V Česku je Skydive zatím jen s Business Premium za 2550 Kč měsíčně.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/skydive-v-chatgpt-je-hlasove-ovladani-pocitace-o-jakem-jsme-vzdy-snili-ma-jen-dva-hacky-cenu-a-dostupnost/sc-3-a-245039/default.aspx",
-     "published_at": "2026-12-15T09:58:00Z",
-     "coverage": [
-      "CzechCrunch",
-      "Živě.cz"
-     ]
-    },
     {
      "category": "security",
      "title": "Expert o útoku na ministerstvo: Některá selhání byla kritická. Kyberbezpečnost je top priorita",
@@ -28,15 +16,21 @@
     },
     {
      "category": "tech",
-     "title": "Foodora končí s autonomními roboty, kteří v Praze rozváželi jídlo",
-     "summary": "Autonomní roboti, kteří v některých částech Prahy rozváželi jídlo a nákupy pro Foodoru, končí. Po roce pilotního provozu se na tom dohodla rozvážková platforma se společností Starship Technologies, která vozítka poskytovala. Technicky projekt fungoval bez problémů, zákazníků ale nebylo dost, informoval na internetu Adam Kolesa, ředitel Foodory pro Česko.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/foodora-konci-s-autonomnimi-roboty-kteri-v-praze-rozvazeli-jidlo/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-15T17:27:12Z",
-     "coverage": [
-      "CzechCrunch",
-      "Lupa.cz"
-     ]
+     "title": "Microsoft hasil požáry. Jestli se vám častěji restartoval počítač, mohly za to mimořádné aktualizace Windows",
+     "summary": "Microsoft musel rychle opravit díru v IIS, který byla pod útokem. • Pro Windows 11 a 10 vyšla mimořádná aktualizace dva dny po záplatovacím úterý. • Výrobce ale krátce nato musel vyřešit jednu chybu.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/microsoft-hasil-pozary-jestli-se-vam-casteji-restartoval-pocitac-mohly-za-to-mimoradne-aktualizace-windows/sc-3-a-245032/default.aspx",
+     "published_at": "2026-12-16T09:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "crypto",
+     "title": "Když bitcoin padá, klienti Anycoinu nakupují. Za čtyři dny cenových propadů zobchodovali 283 milionů korun",
+     "summary": "Data z dvanácti prudkých propadů od ledna 2025 ukazují, že klienti české kryptosměnárny v takové dny nakupují bitcoin skoro třikrát víc než jindy.",
+     "source": "CzechCrunch",
+     "url": "https://cc.cz/kdyz-bitcoin-pada-klienti-anycoinu-nakupuji-za-ctyri-dny-cenovych-propadu-zobchodovali-283-milionu-korun/",
+     "published_at": "2026-12-16T09:22:39Z",
+     "coverage": []
     }
    ]
   },

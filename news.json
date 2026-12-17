@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T15:19:33Z",
+ "generated_at": "2026-12-17T10:55:00Z",
  "days": [
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "category": "tech",
+     "title": "Microsoft hasil požáry. Jestli se vám častěji restartoval počítač, mohly za to mimořádné aktualizace Windows",
+     "summary": "Microsoft musel rychle opravit díru v IIS, který byla pod útokem. • Pro Windows 11 a 10 vyšla mimořádná aktualizace dva dny po záplatovacím úterý. • Výrobce ale krátce nato musel vyřešit jednu chybu.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/microsoft-hasil-pozary-jestli-se-vam-casteji-restartoval-pocitac-mohly-za-to-mimoradne-aktualizace-windows/sc-3-a-245032/default.aspx",
+     "published_at": "2026-12-16T09:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "crypto",
+     "title": "Když bitcoin padá, klienti Anycoinu nakupují. Za čtyři dny cenových propadů zobchodovali 283 milionů korun",
+     "summary": "Data z dvanácti prudkých propadů od ledna 2025 ukazují, že klienti české kryptosměnárny v takové dny nakupují bitcoin skoro třikrát víc než jindy.",
+     "source": "CzechCrunch",
+     "url": "https://cc.cz/kdyz-bitcoin-pada-klienti-anycoinu-nakupuji-za-ctyri-dny-cenovych-propadu-zobchodovali-283-milionu-korun/",
+     "published_at": "2026-12-16T09:22:39Z",
+     "coverage": []
+    },
+    {
+     "category": "tech",
+     "title": "Zájemce odmítali, teď mají rekord. Majitelé Slevomatu vybrali od nejbohatších rodin i bank 7,4 miliardy",
+     "summary": "Pátý fond Genesis Capital získal od investorů 306 milionů eur, dvakrát víc než minule. Rozhlížejí se po celé střední Evropě včetně Německa.",
+     "source": "CzechCrunch",
+     "url": "https://cc.cz/zajemce-odmitali-ted-maji-rekord-majitele-slevomatu-vybrali-od-nejbohatsich-rodin-i-bank-74-miliardy/",
+     "published_at": "2026-12-17T05:21:17Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "items": [
@@ -62,38 +94,6 @@
      "source": "Lupa.cz",
      "url": "https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/?utm_source=rss&utm_medium=text&utm_campaign=rss",
      "published_at": "2026-12-14T05:30:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "items": [
-    {
-     "category": "ai",
-     "title": "Nvidia navrhuje top-level adresář pro AI agenty, BcacheFS kompletně v Rustu",
-     "summary": "Intel ohlásil otevřený formát komprese textur TSNC, týden v KDE nejen o animacích pro dlaždice, vývojová verze Wine 12.0-rc2 opravuje tři desítky chyb, vyšel engine Godot 4.8 s řadou vylepšení.",
-     "source": "Root.cz",
-     "url": "https://www.root.cz/clanky/nvidia-navrhuje-top-level-adresar-pro-ai-agenty-bcachefs-kompletne-v-rustu/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-12T23:00:00Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "Tenký iPhone Air možná skončí po druhé generaci. Nástupce dostane dva fotoaparáty a úspornější čip",
-     "summary": "Druhá generace tenkého iPhonu Air pravděpodobně dorazí až na jaře roku 2027 • Novinka nabídne dva zadní fotoaparáty, větší baterii a modernější procesor A20 • Kvůli slabým prodejům první generace však Apple údajně zvažuje ukončení celé řady",
-     "source": "Živě.cz",
-     "url": "https://mobilmania.zive.cz/clanky/tenky-iphone-air-mozna-skonci-po-druhe-generaci-nastupce-dostane-dva-fotoaparaty-a-uspornejsi-cip/sc-3-a-1365888/default.aspx",
-     "published_at": "2026-12-13T15:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "Sankcím navzdory. Americké AI čipy proudí do Číny přes jihovýchodní Asii",
-     "summary": "Spojené státy už několik let blokují vývoz nejvýkonnějších procesorů do Číny. Čipy, které se využívají zejména v oblasti umělé inteligence, nechce Washington Pekingu poskytnout, aby zpomalil čínský vývoj špičkových technologií. Země jihovýchodní Asie to proměnilo v obří uzly výpočetní techniky.",
-     "source": "iROZHLAS",
-     "url": "https://www.irozhlas.cz/veda-technologie/technologie/sankcim-navzdory-americke-ai-cipy-proudi-do-ciny-pres-jihovychodni-asii_2612130647_elev",
-     "published_at": "2026-12-13T05:47:00Z",
      "coverage": []
     }
    ]

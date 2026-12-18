@@ -1,7 +1,42 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T10:55:00Z",
+ "generated_at": "2026-12-18T10:29:04Z",
  "days": [
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "category": "tech",
+     "title": "Microsoft posílá miliardy z ČR do Irska, Windows 11 na některých PC nebudou fungovat, DNS 1.1.1.1 končí v Belgii",
+     "summary": "Česká firma přesla z Anthropicu na vlastní hardware a ušetřila. OpenAI GPT-6.3 Astra je zde. Zprávy z technologií, každý pátek na Lupě.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/clanky/microsoft-posila-miliardy-z-cr-do-irska-windows-11-na-nekterych-pc-nebudou-fungovat-dns-1-1-1-1-konci-v-belgii/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-18T05:30:00Z",
+     "coverage": [
+      "Lupa.cz",
+      "Živě.cz"
+     ]
+    },
+    {
+     "category": "tech",
+     "title": "Evropská komise vyměřila TikToku pokutu ve výši skoro 2 miliard eur. Důvodem je návykový design, síť se odvolá",
+     "summary": "Evropská komise udělila sociální síti TikTok pokutu 1,91 miliardy eur, tedy v přepočtu skoro 47 miliard korun. Důvodem má být porušení aktu o digitálních službách (DSA): platforma podle Komise dostatečně neřešila rizika spojená s návykovým designem své aplikace. Sociální síť s pokutou nesouhlasí a hodlá se odvolat.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/evropska-komise-vymerila-tiktoku-pokutu-ve-vysi-skoro-2-miliard-eur-duvodem-je-navykovy-design/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-17T12:55:30Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Umělá inteligence uhodla z videa PIN k iPhonu. Není to ale tak děsivé, jak se zdá",
+     "summary": "GPT-6.3 Astra odhadl náhodný PIN ve čtyřech z pěti videí natočených z boku • Videa měla zvuk a model směl spouštět kód, nejde tedy o pouhé sledování • Časem může pomoci promíchání číslic, už teď lze přejít na alfanumerický kód",
+     "source": "Živě.cz",
+     "url": "https://mobilmania.zive.cz/clanky/umela-inteligence-uhodla-z-videa-pin-k-iphonu-neni-to-ale-tak-desive-jak-se-zda/sc-3-a-1365913/default.aspx",
+     "published_at": "2026-12-17T12:45:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "items": [
@@ -62,38 +97,6 @@
      "source": "CzechCrunch",
      "url": "https://cc.cz/kdyz-bitcoin-pada-klienti-anycoinu-nakupuji-za-ctyri-dny-cenovych-propadu-zobchodovali-283-milionu-korun/",
      "published_at": "2026-12-16T09:22:39Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "items": [
-    {
-     "category": "security",
-     "title": "Hackeři získali přístup k údajům desítek tisíc zákazníků Jysk. Obchod varuje před podvody",
-     "summary": "Dánský nábytkářský gigant Jysk, který se specializuje na vybavení domácnosti, se stal cílem kybernetického útoku. Neznámí hackeři se zaměřili na část internetového obchodu určeného výhradně pro firemní zákazníky a získali přístup k jejich osobním údajům. „V České republice se bezpečnostní incident týká vyšších desítek tisíc firemních zákazníků,“ řekla mluvčí společnosti Jysk Zuzana Rafajlovič.",
-     "source": "iROZHLAS",
-     "url": "https://www.irozhlas.cz/veda-technologie/technologie/hackeri-ziskali-pristup-k-udajum-desitek-tisic-zakazniku-jysk-obchod-varuje-pred_2612141620_dci",
-     "published_at": "2026-12-14T15:20:00Z",
-     "coverage": []
-    },
-    {
-     "category": "tech",
-     "title": "Dvacet let budoval firmu bez investorů. Dnes jeho stroje hlídají evropská moře a udělaly z něj miliardáře",
-     "summary": "Z nenápadného dodavatele dat se stal obranný gigant se zakázkou pro britskou armádu za skoro 12 miliard korun. A v budoucnu chce i do vesmíru.",
-     "source": "CzechCrunch",
-     "url": "https://cc.cz/dvacet-let-budoval-firmu-bez-investoru-dnes-jeho-stroje-hlidaji-evropska-more-a-udelaly-z-nej-miliardare/",
-     "published_at": "2026-12-14T05:32:21Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "Šlo nejspíš o útok s využitím AI agentů. Podívejte se do zákulisí velkého kyberincidentu na ČVUT",
-     "summary": "Takto rozsáhlý kyberútok ČVUT ještě nezažilo. Ačkoli se o něm psalo jako o důsledku zranitelností PHP2Shell, ve skutečnosti šlo o zneužití jiné slabiny.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/clanky/slo-nejspis-o-utok-s-vyuzitim-ai-agentu-podivejte-se-do-zakulisi-velkeho-kyberincidentu-na-cvut/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-14T05:30:00Z",
      "coverage": []
     }
    ]

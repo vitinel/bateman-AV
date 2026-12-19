@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-12-18T10:29:04Z",
+ "generated_at": "2026-12-19T09:58:53Z",
  "days": [
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "category": "tech",
+     "title": "Microsoft posílá miliardy z ČR do Irska, Windows 11 na některých PC nebudou fungovat, DNS 1.1.1.1 končí v Belgii",
+     "summary": "Česká firma přesla z Anthropicu na vlastní hardware a ušetřila. OpenAI GPT-6.3 Astra je zde. Zprávy z technologií, každý pátek na Lupě.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/clanky/microsoft-posila-miliardy-z-cr-do-irska-windows-11-na-nekterych-pc-nebudou-fungovat-dns-1-1-1-1-konci-v-belgii/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-18T05:30:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Kdo má největší kapacitu pro rozvoj AI? Studie vytvořila žebříček evropských zemí",
+     "summary": "Stejně jako ve zbytku světa i v Evropě se rozšiřuje umělá inteligence – v letošním roce ji využívalo 32,5 procenta firem s deseti a více zaměstnanci. To je dvojnásobek oproti roku 2024. Samotné zavádění umělé inteligence ale nevypovídá o tom, jak jsou země připraveny na její rozvoj a využívání.",
+     "source": "iROZHLAS",
+     "url": "https://www.irozhlas.cz/veda-technologie/technologie/kdo-ma-nejvetsi-kapacitu-pro-rozvoj-ai-studie-vytvorila-zebricek-evropskych-zemi_2612182339_jor",
+     "published_at": "2026-12-18T22:39:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Umělá inteligence odhalila stovky studií s podezřelými daty. Našla je i v práci nositele Nobelovy ceny za chemii",
+     "summary": "Automatizované audity odhalily přes 700 vědeckých studií s podezřelými daty • Vygenerované číselné řady pronikly i do práce laureáta Nobelovy ceny D. Bakera • Shoda hned neznamená podvod, ukazuje však na slabiny recenzního řízení",
+     "source": "Živě.cz",
+     "url": "https://vtm.zive.cz/clanky/umela-inteligence-odhalila-stovky-studii-s-podezrelymi-daty-nasla-je-i-v-praci-nositele-nobelovy-ceny-za-chemii/sc-870-a-245065/default.aspx",
+     "published_at": "2026-12-18T10:47:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "items": [
@@ -65,38 +97,6 @@
      "source": "CzechCrunch",
      "url": "https://cc.cz/zajemce-odmitali-ted-maji-rekord-majitele-slevomatu-vybrali-od-nejbohatsich-rodin-i-bank-74-miliardy/",
      "published_at": "2026-12-17T05:21:17Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-16",
-   "items": [
-    {
-     "category": "security",
-     "title": "Expert o útoku na ministerstvo: Některá selhání byla kritická. Kyberbezpečnost je top priorita",
-     "summary": "Bezpečnostní rada státu v úterý jedná o kybernetickém útoku na systémy ministerstva vnitra. Podle resortu se hackeři do systému dostali přes aplikaci odborového svazu.",
-     "source": "iROZHLAS",
-     "url": "https://www.irozhlas.cz/veda-technologie/technologie/expert-o-utoku-na-ministerstvo-nektera-selhani-byla-kriticka-kyberbezpecnost-je_2612151707_dci",
-     "published_at": "2026-12-15T16:07:00Z",
-     "coverage": []
-    },
-    {
-     "category": "tech",
-     "title": "Microsoft hasil požáry. Jestli se vám častěji restartoval počítač, mohly za to mimořádné aktualizace Windows",
-     "summary": "Microsoft musel rychle opravit díru v IIS, který byla pod útokem. • Pro Windows 11 a 10 vyšla mimořádná aktualizace dva dny po záplatovacím úterý. • Výrobce ale krátce nato musel vyřešit jednu chybu.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/microsoft-hasil-pozary-jestli-se-vam-casteji-restartoval-pocitac-mohly-za-to-mimoradne-aktualizace-windows/sc-3-a-245032/default.aspx",
-     "published_at": "2026-12-16T09:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "crypto",
-     "title": "Když bitcoin padá, klienti Anycoinu nakupují. Za čtyři dny cenových propadů zobchodovali 283 milionů korun",
-     "summary": "Data z dvanácti prudkých propadů od ledna 2025 ukazují, že klienti české kryptosměnárny v takové dny nakupují bitcoin skoro třikrát víc než jindy.",
-     "source": "CzechCrunch",
-     "url": "https://cc.cz/kdyz-bitcoin-pada-klienti-anycoinu-nakupuji-za-ctyri-dny-cenovych-propadu-zobchodovali-283-milionu-korun/",
-     "published_at": "2026-12-16T09:22:39Z",
      "coverage": []
     }
    ]

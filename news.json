@@ -1,7 +1,30 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T09:58:53Z",
+ "generated_at": "2026-12-20T10:03:22Z",
  "days": [
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "category": "tech",
+     "title": "Levné mobily nevymizí, nejspíš ale poběží na použitých paměťových čipech. Zákazník nic nepozná",
+     "summary": "V roce 2027 má repasované paměti dostat přes 50 milionů nových smartphonů • Levnější čipy mohou udržet na trhu nejdostupnější modely, hrozí ale kratší životnost • Řešením pro férový výběr by mohla být jasná informace přímo na krabičce telefonu",
+     "source": "Živě.cz",
+     "url": "https://mobilmania.zive.cz/clanky/levne-mobily-nevymizi-nejspis-ale-pobezi-na-pouzitych-pametovych-cipech-zakaznik-nic-nepozna/sc-3-a-1365912/default.aspx",
+     "published_at": "2026-12-20T09:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "tech",
+     "title": "V Severním moři roste obří zásuvka pro větrné farmy. Stěny má z gigantických betonových beden s pískem",
+     "summary": "Belgický ostrov v Severním moři má hotový obvod z 23 kesonů i písečnou výplň. • Z větrných farem má sbírat 3,5 GW, propojí Belgii s Británií a Dánskem. • Odhad nákladů narostl na 8 miliard eur, proud na pevninu má dorazit až v roce 2031.",
+     "source": "Živě.cz",
+     "url": "https://vtm.zive.cz/clanky/v-severnim-mori-roste-obri-zasuvka-pro-vetrne-farmy-steny-ma-z-gigantickych-betonovych-beden-s-piskem/sc-870-a-245057/default.aspx",
+     "published_at": "2026-12-19T12:45:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "items": [
@@ -65,38 +88,6 @@
      "source": "Živě.cz",
      "url": "https://mobilmania.zive.cz/clanky/umela-inteligence-uhodla-z-videa-pin-k-iphonu-neni-to-ale-tak-desive-jak-se-zda/sc-3-a-1365913/default.aspx",
      "published_at": "2026-12-17T12:45:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "items": [
-    {
-     "category": "tech",
-     "title": "Microsoft hasil požáry. Jestli se vám častěji restartoval počítač, mohly za to mimořádné aktualizace Windows",
-     "summary": "Microsoft musel rychle opravit díru v IIS, který byla pod útokem. • Pro Windows 11 a 10 vyšla mimořádná aktualizace dva dny po záplatovacím úterý. • Výrobce ale krátce nato musel vyřešit jednu chybu.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/microsoft-hasil-pozary-jestli-se-vam-casteji-restartoval-pocitac-mohly-za-to-mimoradne-aktualizace-windows/sc-3-a-245032/default.aspx",
-     "published_at": "2026-12-16T09:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "crypto",
-     "title": "Když bitcoin padá, klienti Anycoinu nakupují. Za čtyři dny cenových propadů zobchodovali 283 milionů korun",
-     "summary": "Data z dvanácti prudkých propadů od ledna 2025 ukazují, že klienti české kryptosměnárny v takové dny nakupují bitcoin skoro třikrát víc než jindy.",
-     "source": "CzechCrunch",
-     "url": "https://cc.cz/kdyz-bitcoin-pada-klienti-anycoinu-nakupuji-za-ctyri-dny-cenovych-propadu-zobchodovali-283-milionu-korun/",
-     "published_at": "2026-12-16T09:22:39Z",
-     "coverage": []
-    },
-    {
-     "category": "tech",
-     "title": "Zájemce odmítali, teď mají rekord. Majitelé Slevomatu vybrali od nejbohatších rodin i bank 7,4 miliardy",
-     "summary": "Pátý fond Genesis Capital získal od investorů 306 milionů eur, dvakrát víc než minule. Rozhlížejí se po celé střední Evropě včetně Německa.",
-     "source": "CzechCrunch",
-     "url": "https://cc.cz/zajemce-odmitali-ted-maji-rekord-majitele-slevomatu-vybrali-od-nejbohatsich-rodin-i-bank-74-miliardy/",
-     "published_at": "2026-12-17T05:21:17Z",
      "coverage": []
     }
    ]

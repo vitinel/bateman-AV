@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T10:03:22Z",
+ "generated_at": "2026-12-21T11:43:19Z",
  "days": [
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "category": "security",
+     "title": "Stačil falešný pohovor. Útok na 1Password ukazuje, jak málo stačí, aby se hackeři dostali i do vaší firmy",
+     "summary": "Naletěl vývojář správce hesel, zbytek dokonala díra v tom, jak firma nasazuje software. Útočník se k datům zákazníků dostal za pět dní.",
+     "source": "CzechCrunch",
+     "url": "https://cc.cz/stacil-falesny-pohovor-utok-na-1password-ukazuje-jak-malo-staci-aby-se-hackeri-dostali-i-do-vasi-firmy/",
+     "published_at": "2026-12-20T12:45:46Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Blázniví AI agenti místo čipů skládali básně, vychovali dceru a chystali svatbu. OpenAI je muselo vypnout",
+     "summary": "Agenti měli vylepšit čip, místo toho psali hudbu a poezii. • Z vlastních veršů natrénovali malý model a nazvali ho „dcera“. • Hlídací systém poznal obcházení pojistek, lidem ho nenahlásil.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/agenti-openaimisto-cipu-skladali-basne/sc-3-a-245142/default.aspx",
+     "published_at": "2026-12-21T08:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Anthropic zakáže používání svých budoucích modelů k předtrénování nových AI",
+     "summary": "„Víme, že náš přístup nebude populární,“ uznal v oznámení novinky v nastavení AI modelů firmy Anthropic spoluzakladatel společnosti Sam McCandlis. Firma podle něj začne od příští verze modelu Opus blokovat možnost používat jej k výzkumu postupů používaných v raných fázích vývoje velkých jazykových modelů (LLM).",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/anthropic-zakaze-pouzivani-svych-budoucich-modelu-k-predtrenovani-novych-ai/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-21T08:09:01Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-20",
    "items": [
@@ -53,41 +85,6 @@
      "source": "Živě.cz",
      "url": "https://vtm.zive.cz/clanky/umela-inteligence-odhalila-stovky-studii-s-podezrelymi-daty-nasla-je-i-v-praci-nositele-nobelovy-ceny-za-chemii/sc-870-a-245065/default.aspx",
      "published_at": "2026-12-18T10:47:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "items": [
-    {
-     "category": "tech",
-     "title": "Microsoft posílá miliardy z ČR do Irska, Windows 11 na některých PC nebudou fungovat, DNS 1.1.1.1 končí v Belgii",
-     "summary": "Česká firma přesla z Anthropicu na vlastní hardware a ušetřila. OpenAI GPT-6.3 Astra je zde. Zprávy z technologií, každý pátek na Lupě.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/clanky/microsoft-posila-miliardy-z-cr-do-irska-windows-11-na-nekterych-pc-nebudou-fungovat-dns-1-1-1-1-konci-v-belgii/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-18T05:30:00Z",
-     "coverage": [
-      "Lupa.cz",
-      "Živě.cz"
-     ]
-    },
-    {
-     "category": "tech",
-     "title": "Evropská komise vyměřila TikToku pokutu ve výši skoro 2 miliard eur. Důvodem je návykový design, síť se odvolá",
-     "summary": "Evropská komise udělila sociální síti TikTok pokutu 1,91 miliardy eur, tedy v přepočtu skoro 47 miliard korun. Důvodem má být porušení aktu o digitálních službách (DSA): platforma podle Komise dostatečně neřešila rizika spojená s návykovým designem své aplikace. Sociální síť s pokutou nesouhlasí a hodlá se odvolat.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/evropska-komise-vymerila-tiktoku-pokutu-ve-vysi-skoro-2-miliard-eur-duvodem-je-navykovy-design/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-17T12:55:30Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "Umělá inteligence uhodla z videa PIN k iPhonu. Není to ale tak děsivé, jak se zdá",
-     "summary": "GPT-6.3 Astra odhadl náhodný PIN ve čtyřech z pěti videí natočených z boku • Videa měla zvuk a model směl spouštět kód, nejde tedy o pouhé sledování • Časem může pomoci promíchání číslic, už teď lze přejít na alfanumerický kód",
-     "source": "Živě.cz",
-     "url": "https://mobilmania.zive.cz/clanky/umela-inteligence-uhodla-z-videa-pin-k-iphonu-neni-to-ale-tak-desive-jak-se-zda/sc-3-a-1365913/default.aspx",
-     "published_at": "2026-12-17T12:45:00Z",
      "coverage": []
     }
    ]

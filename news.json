@@ -1,7 +1,42 @@
 {
  "version": 1,
- "generated_at": "2026-12-21T11:43:19Z",
+ "generated_at": "2026-12-22T11:27:40Z",
  "days": [
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "category": "ai",
+     "title": "Blázniví AI agenti místo čipů skládali básně, vychovali dceru a chystali svatbu. OpenAI je muselo vypnout",
+     "summary": "Agenti měli vylepšit čip, místo toho psali hudbu a poezii. • Z vlastních veršů natrénovali malý model a nazvali ho „dcera“. • Hlídací systém poznal obcházení pojistek, lidem ho nenahlásil.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/agenti-openaimisto-cipu-skladali-basne/sc-3-a-245142/default.aspx",
+     "published_at": "2026-12-21T08:45:00Z",
+     "coverage": [
+      "CzechCrunch",
+      "Živě.cz"
+     ]
+    },
+    {
+     "category": "ai",
+     "title": "Stamilionový exit a vlastní servery Nvidia. Český AI startup vyměnil Anthropic za čínské modely a ušetřil",
+     "summary": "Belgický Team Blue před rokem koupil český AI startup Macaly za zhruba 425 milionů korun. • Díky vlastním serverům Nvidia provozuje Macaly svou službu až desetkrát levněji než nad Anthropicem. • Překážkou jsou dodací lhůty, na AI servery se v Evropě čeká měsíce, někdy i půl roku.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/stamilionovy-exit-a-vlastni-servery-nvidia-cesky-ai-startup-vymenil-anthropic-za-cinske-modely-a-usetril/sc-3-a-245149/default.aspx",
+     "published_at": "2026-12-22T07:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "science",
+     "title": "Elon Musk plní slib a začal rozdávat akcie SpaceX. Miliony amerických dětí dostaly přes 60 miliard korun",
+     "summary": "Každé z 9,2 milionu dětí má na účtu dvě akcie, jednu od Elona Muska a druhou od SpaceX. Celkem může dar přesáhnout 480 miliard korun.",
+     "source": "CzechCrunch",
+     "url": "https://cc.cz/elon-musk-plni-slib-a-zacal-rozdavat-akcie-spacex-miliony-americkych-deti-dostaly-pres-60-miliard-korun/",
+     "published_at": "2026-12-22T07:44:15Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "items": [
@@ -53,38 +88,6 @@
      "source": "Živě.cz",
      "url": "https://vtm.zive.cz/clanky/v-severnim-mori-roste-obri-zasuvka-pro-vetrne-farmy-steny-ma-z-gigantickych-betonovych-beden-s-piskem/sc-870-a-245057/default.aspx",
      "published_at": "2026-12-19T12:45:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "items": [
-    {
-     "category": "tech",
-     "title": "Microsoft posílá miliardy z ČR do Irska, Windows 11 na některých PC nebudou fungovat, DNS 1.1.1.1 končí v Belgii",
-     "summary": "Česká firma přesla z Anthropicu na vlastní hardware a ušetřila. OpenAI GPT-6.3 Astra je zde. Zprávy z technologií, každý pátek na Lupě.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/clanky/microsoft-posila-miliardy-z-cr-do-irska-windows-11-na-nekterych-pc-nebudou-fungovat-dns-1-1-1-1-konci-v-belgii/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-18T05:30:00Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "Kdo má největší kapacitu pro rozvoj AI? Studie vytvořila žebříček evropských zemí",
-     "summary": "Stejně jako ve zbytku světa i v Evropě se rozšiřuje umělá inteligence – v letošním roce ji využívalo 32,5 procenta firem s deseti a více zaměstnanci. To je dvojnásobek oproti roku 2024. Samotné zavádění umělé inteligence ale nevypovídá o tom, jak jsou země připraveny na její rozvoj a využívání.",
-     "source": "iROZHLAS",
-     "url": "https://www.irozhlas.cz/veda-technologie/technologie/kdo-ma-nejvetsi-kapacitu-pro-rozvoj-ai-studie-vytvorila-zebricek-evropskych-zemi_2612182339_jor",
-     "published_at": "2026-12-18T22:39:00Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "Umělá inteligence odhalila stovky studií s podezřelými daty. Našla je i v práci nositele Nobelovy ceny za chemii",
-     "summary": "Automatizované audity odhalily přes 700 vědeckých studií s podezřelými daty • Vygenerované číselné řady pronikly i do práce laureáta Nobelovy ceny D. Bakera • Shoda hned neznamená podvod, ukazuje však na slabiny recenzního řízení",
-     "source": "Živě.cz",
-     "url": "https://vtm.zive.cz/clanky/umela-inteligence-odhalila-stovky-studii-s-podezrelymi-daty-nasla-je-i-v-praci-nositele-nobelovy-ceny-za-chemii/sc-870-a-245065/default.aspx",
-     "published_at": "2026-12-18T10:47:00Z",
      "coverage": []
     }
    ]

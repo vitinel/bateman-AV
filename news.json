@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T11:27:40Z",
+ "generated_at": "2026-12-23T11:24:44Z",
  "days": [
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "category": "ai",
+     "title": "Stamilionový exit a vlastní servery Nvidia. Český AI startup vyměnil Anthropic za čínské modely a ušetřil",
+     "summary": "Belgický Team Blue před rokem koupil český AI startup Macaly za zhruba 425 milionů korun. • Díky vlastním serverům Nvidia provozuje Macaly svou službu až desetkrát levněji než nad Anthropicem. • Překážkou jsou dodací lhůty, na AI servery se v Evropě čeká měsíce, někdy i půl roku.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/stamilionovy-exit-a-vlastni-servery-nvidia-cesky-ai-startup-vymenil-anthropic-za-cinske-modely-a-usetril/sc-3-a-245149/default.aspx",
+     "published_at": "2026-12-22T07:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Hackli Fio banku. Lidem se z účtů ztratilo 12 milionů korun",
+     "summary": "Hackeři napadli Fio banku a připravili klienty o peníze. • Z účtů zmizelo celkem půl milionu eur. • Banka poškozeným klientům vrátí všechny peníze.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/hackli-fio-banku-lidem-se-z-uctu-ztratilo-12-milionu-korun/sc-3-a-245192/default.aspx",
+     "published_at": "2026-12-23T09:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "crypto",
+     "title": "Čech prodal kryptoměny a nakoupil AI počítače Nvidia. S Alzou to nevyšlo, sám jich má brzy protočit za sto milionů",
+     "summary": "Samuel Seidel je vývojář a podnikatel, který už vyzkoušel více projektů. Provozoval například e-shop s materiály pro 3D tisk. Ten podle jeho slov v nejlepších měsících udělal tržby kolem 700 tisíc korun.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/cech-prodal-kryptomeny-a-nakoupil-ai-pocitace-nvidia-s-alzou-to-nevyslo-sam-jich-ma-brzy-protocit-za-sto-milionu/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-23T09:14:11Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "items": [
@@ -65,29 +97,6 @@
      "source": "Lupa.cz",
      "url": "https://www.lupa.cz/aktuality/anthropic-zakaze-pouzivani-svych-budoucich-modelu-k-predtrenovani-novych-ai/?utm_source=rss&utm_medium=text&utm_campaign=rss",
      "published_at": "2026-12-21T08:09:01Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "items": [
-    {
-     "category": "tech",
-     "title": "Levné mobily nevymizí, nejspíš ale poběží na použitých paměťových čipech. Zákazník nic nepozná",
-     "summary": "V roce 2027 má repasované paměti dostat přes 50 milionů nových smartphonů • Levnější čipy mohou udržet na trhu nejdostupnější modely, hrozí ale kratší životnost • Řešením pro férový výběr by mohla být jasná informace přímo na krabičce telefonu",
-     "source": "Živě.cz",
-     "url": "https://mobilmania.zive.cz/clanky/levne-mobily-nevymizi-nejspis-ale-pobezi-na-pouzitych-pametovych-cipech-zakaznik-nic-nepozna/sc-3-a-1365912/default.aspx",
-     "published_at": "2026-12-20T09:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "tech",
-     "title": "V Severním moři roste obří zásuvka pro větrné farmy. Stěny má z gigantických betonových beden s pískem",
-     "summary": "Belgický ostrov v Severním moři má hotový obvod z 23 kesonů i písečnou výplň. • Z větrných farem má sbírat 3,5 GW, propojí Belgii s Británií a Dánskem. • Odhad nákladů narostl na 8 miliard eur, proud na pevninu má dorazit až v roce 2031.",
-     "source": "Živě.cz",
-     "url": "https://vtm.zive.cz/clanky/v-severnim-mori-roste-obri-zasuvka-pro-vetrne-farmy-steny-ma-z-gigantickych-betonovych-beden-s-piskem/sc-870-a-245057/default.aspx",
-     "published_at": "2026-12-19T12:45:00Z",
      "coverage": []
     }
    ]

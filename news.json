@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T11:24:44Z",
+ "generated_at": "2026-12-24T11:24:29Z",
  "days": [
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "category": "security",
+     "title": "Hackli Fio banku. Lidem se z účtů ztratilo 12 milionů korun",
+     "summary": "Hackeři napadli Fio banku a připravili klienty o peníze. • Z účtů zmizelo celkem půl milionu eur. • Banka poškozeným klientům vrátí všechny peníze.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/hackli-fio-banku-lidem-se-z-uctu-ztratilo-12-milionu-korun/sc-3-a-245192/default.aspx",
+     "published_at": "2026-12-23T09:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "crypto",
+     "title": "Čech prodal kryptoměny a nakoupil AI počítače Nvidia. S Alzou to nevyšlo, sám jich má brzy protočit za sto milionů",
+     "summary": "Samuel Seidel je vývojář a podnikatel, který už vyzkoušel více projektů. Provozoval například e-shop s materiály pro 3D tisk. Ten podle jeho slov v nejlepších měsících udělal tržby kolem 700 tisíc korun.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/cech-prodal-kryptomeny-a-nakoupil-ai-pocitace-nvidia-s-alzou-to-nevyslo-sam-jich-ma-brzy-protocit-za-sto-milionu/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-23T09:14:11Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Applu hrozí velký průšvih. Hackeři spustili odpočet a tvrdí, že mají data z vývoje iPhonů",
+     "summary": "Skupina SafePay tvrdí, že získala přes 5 tisíc interních záznamů od Applu • Týkají se vývoje a testování, nejen u iPhonů, iPadů a Apple Watch • Apple únik nepotvrdil ani nevyvrátil, osobní data uživatelů ohrožena být nemají",
+     "source": "Živě.cz",
+     "url": "https://mobilmania.zive.cz/clanky/applu-hrozi-velky-prusvih-hackeri-spustili-odpocet-a-tvrdi-ze-maji-data-z-vyvoje-iphonu/sc-3-a-1365944/default.aspx",
+     "published_at": "2026-12-23T07:52:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-23",
    "items": [
@@ -65,38 +97,6 @@
      "source": "CzechCrunch",
      "url": "https://cc.cz/elon-musk-plni-slib-a-zacal-rozdavat-akcie-spacex-miliony-americkych-deti-dostaly-pres-60-miliard-korun/",
      "published_at": "2026-12-22T07:44:15Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-21",
-   "items": [
-    {
-     "category": "security",
-     "title": "Stačil falešný pohovor. Útok na 1Password ukazuje, jak málo stačí, aby se hackeři dostali i do vaší firmy",
-     "summary": "Naletěl vývojář správce hesel, zbytek dokonala díra v tom, jak firma nasazuje software. Útočník se k datům zákazníků dostal za pět dní.",
-     "source": "CzechCrunch",
-     "url": "https://cc.cz/stacil-falesny-pohovor-utok-na-1password-ukazuje-jak-malo-staci-aby-se-hackeri-dostali-i-do-vasi-firmy/",
-     "published_at": "2026-12-20T12:45:46Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "Blázniví AI agenti místo čipů skládali básně, vychovali dceru a chystali svatbu. OpenAI je muselo vypnout",
-     "summary": "Agenti měli vylepšit čip, místo toho psali hudbu a poezii. • Z vlastních veršů natrénovali malý model a nazvali ho „dcera“. • Hlídací systém poznal obcházení pojistek, lidem ho nenahlásil.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/agenti-openaimisto-cipu-skladali-basne/sc-3-a-245142/default.aspx",
-     "published_at": "2026-12-21T08:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "Anthropic zakáže používání svých budoucích modelů k předtrénování nových AI",
-     "summary": "„Víme, že náš přístup nebude populární,“ uznal v oznámení novinky v nastavení AI modelů firmy Anthropic spoluzakladatel společnosti Sam McCandlis. Firma podle něj začne od příští verze modelu Opus blokovat možnost používat jej k výzkumu postupů používaných v raných fázích vývoje velkých jazykových modelů (LLM).",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/anthropic-zakaze-pouzivani-svych-budoucich-modelu-k-predtrenovani-novych-ai/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-21T08:09:01Z",
      "coverage": []
     }
    ]

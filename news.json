@@ -1,7 +1,42 @@
 {
  "version": 1,
- "generated_at": "2026-12-27T11:05:55Z",
+ "generated_at": "2026-12-28T12:58:09Z",
  "days": [
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "category": "security",
+     "title": "S hackem se potýká také Zásilkovna. Varuje před podvodníky, kteří mohou zneužít uniklá data",
+     "summary": "Zásilkovna informovala zákazníky o kybernetickém útoku na globální systém jejího dodavatele. Incident se týká systému, ve kterém firma eviduje žádosti o pomoc se zásilkami z výdejních boxů. Neoprávněná osoba mohla získat jména zákazníků, jejich telefonní čísla, e-mailové adresy a čísla ...",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/s-hackem-se-potyka-take-zasilkovna-varuje-pred-podvodniky-kteri-mohou-zneuzit-unikla-data/sc-3-a-245235/default.aspx",
+     "published_at": "2026-12-28T09:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Česká banka po kyberútoku vypla bankovnictví i platby. Unikla data zákazníků",
+     "summary": "Další tuzemská instituce musí řešit kybernetický útok, který má vliv na nefunkčnost některých služeb. J&T Banka musela v Česku a na Slovensku vypnout internetové a mobilní bankovnictví a zpracování odchozích plateb. Problémy podle zákazníků nastaly krátce po Štědrém dni a stále přetrvávají.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/aktuality/ceska-banka-po-kyberutoku-vypla-bankovnictvi-i-platby-unikla-data-zakazniku/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-27T21:49:44Z",
+     "coverage": [
+      "Lupa.cz",
+      "Živě.cz"
+     ]
+    },
+    {
+     "category": "security",
+     "title": "Postřehy z bezpečnosti: útoky na energetiku, zero-click a úniky dat",
+     "summary": "V dnešním díle se podíváme na AI agenty, kteří se vymkli kontrole, na kybernetický útok na polskou energetickou síť, falešnou blockchainovou firmu CITA Lab a kritickou zranitelnost v Keycloaku.",
+     "source": "Root.cz",
+     "url": "https://www.root.cz/clanky/postrehy-z-bezpecnosti-utoky-na-energetiku-zero-click-a-uniky-dat/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-27T23:00:10Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "items": []
@@ -9,38 +44,6 @@
   {
    "date": "2026-12-26",
    "items": [
-    {
-     "category": "ai",
-     "title": "Rusko zavádí limity na internet, zakladatel dělá pořádek v Googlu, EU má nové AI modely a prý ji vedou poloidioti",
-     "summary": "Nové AI modely od Anthropicu, Googlu a Mistralu. Proton spouští překladač. Google omezí anonymní vyhledávání.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/clanky/rusko-zavadi-limity-na-internet-zakladatel-dela-poradek-v-googlu-eu-ma-nove-ai-modely-a-pry-ji-vedou-poloidioti/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-25T05:30:00Z",
-     "coverage": []
-    },
-    {
-     "category": "ai",
-     "title": "Pojďme porazit Anthropic. Evropa bude mít vlastní suverénní AI, říká po prodeji Aisle Ondřej Vlček",
-     "summary": "Bývalý šéf Avastu na konferenci Money Maker popsal, jak prodával startup Aisle i jak AI modely přes noc udělaly z bezpečnosti kódu hlavní téma oboru.",
-     "source": "CzechCrunch",
-     "url": "https://cc.cz/pojdme-porazit-anthropic-evropa-bude-mit-vlastni-suverenni-ai-rika-po-prodeji-aisle-ondrej-vlcek/",
-     "published_at": "2026-12-25T06:10:42Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "items": [
-    {
-     "category": "ai",
-     "title": "Blouzní Macron o vítězství v AI a vedou EU poloidioti? Evropa má nadějné technologie pro AI, i díky Čechům",
-     "summary": "Francouzský prezident tvrdí, že Evropa může závod v umělé inteligenci vyhrát, šéf Palantiru ji naopak označuje za katastrofu. • Podle evropského zmocněnce pro AI má Evropa 12 až 18 měsíců na to, aby udržela tempo. • Naději dávají evropské čipy, servery i jazykové modely, na jejichž vývoji se ...",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/blouzni-macron-o-vitezstvi-v-ai-a-vedou-eu-poloidioti-evropa-ma-nadejne-technologie-pro-ai-i-diky-cechum/sc-3-a-245195/default.aspx",
-     "published_at": "2026-12-24T08:45:00Z",
-     "coverage": []
-    },
     {
      "category": "ai",
      "title": "Rusko zavádí limity na internet, zakladatel dělá pořádek v Googlu, EU má nové AI modely a prý ji vedou poloidioti",

@@ -1,7 +1,42 @@
 {
  "version": 1,
- "generated_at": "2026-12-29T12:24:17Z",
+ "generated_at": "2026-12-30T11:48:03Z",
  "days": [
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "category": "ai",
+     "title": "Googlu na Štědrý den ukradli kód modelů Gemini 4. Odmítá ale prozradit, jestli útočník získal i to nejcennější",
+     "summary": "Z testovacího cloudu Googlu zmizel kód dvou modelů Gemini 4. • Google neřekl, zda unikly i samotné váhy modelů. • S vahami by šlo snadno odstranit většinu bezpečnostních pojistek.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/google-kradez-modelu-gemini-4/sc-3-a-245265/default.aspx",
+     "published_at": "2026-12-29T19:42:00Z",
+     "coverage": [
+      "CzechCrunch",
+      "Živě.cz"
+     ]
+    },
+    {
+     "category": "tech",
+     "title": "KLDR letos ukradla při kyberútocích rekordních 6,95 miliardy dolarů, odhadl Soul",
+     "summary": "Severní Korea letos ukradla zahraničním firmám prostřednictvím kybernetických útoků virtuální aktiva za rekordních 6,95 miliardy USD (zhruba 159,8 miliardy Kč). S odkazem na zprávu jihokorejské Národní zpravodajské služby (NIS) to uvedla agentura Reuters.",
+     "source": "iROZHLAS",
+     "url": "https://www.irozhlas.cz/veda-technologie/technologie/kldr-letos-ukradla-pri-kyberutocich-rekordnich-695-miliardy-dolaru-odhadl-soul_2612291316_cen",
+     "published_at": "2026-12-29T12:16:00Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Kyberútoků přibývá. ‚Ukradené údaje mohou poté posloužit při phishingových útocích,‘ varuje expert",
+     "summary": "Zásilkovna, J&T Banka nebo Donio – nejen tyto firmy čelily v posledních dnech kybernetickým útokům. V některých případech se hackerům podařilo získat osobní údaje klientů. Podle ministerstva vnitra přitom může podobných incidentů do budoucna přibývat.",
+     "source": "iROZHLAS",
+     "url": "https://www.irozhlas.cz/veda-technologie/technologie/kyberutoku-pribyva-ukradene-udaje-mohou-pote-poslouzit-pri-phishingovych-utocich_2612291130_ako",
+     "published_at": "2026-12-29T10:30:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "items": [
@@ -71,10 +106,6 @@
      "coverage": []
     }
    ]
-  },
-  {
-   "date": "2026-12-27",
-   "items": []
   }
  ]
 }

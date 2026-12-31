@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T11:48:03Z",
+ "generated_at": "2026-12-31T12:12:44Z",
  "days": [
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "category": "security",
+     "title": "Po Googlu čelil i Anthropic hackerskému útoku. Podle jeho šéfa se mu podařilo zabránit",
+     "summary": "Americká společnost Anthropic, která patří mezi hlavní hráče při vývoji umělé inteligence (AI), odvrátila pokus o hackerský útok na své systémy. Napsal to na sociální síti X generální ředitel firmy Dario Amodei. Jeho vyjádření se objevilo krátce poté, co společnost Google oznámila, že hackeři získali zdrojový kód dvou jejích modelů AI.",
+     "source": "iROZHLAS",
+     "url": "https://www.irozhlas.cz/veda-technologie/technologie/po-googlu-celil-i-anthropic-hackerskemu-utoku-podle-jeho-sefa-se-mu-podarilo_2612310900_dci",
+     "published_at": "2026-12-31T08:00:00Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Pohled do zákulisí úniků dat: 190 tisíc pokusů na jediný e-shop za měsíc. Hackeři fungují na AI steroidech",
+     "summary": "Příklad z českého e-shopu ukazuje míru útoků, s jakou se dnes obchody a služby na internetu musejí vyrovnat. Roboti se za jediný měsíc pokusili skoro dvěstětisíckrát stáhnout soubor, v němž mohou být uložená hesla i přístupové klíče. To je jen viditelná část útoků, upozorňuje obchod.",
+     "source": "Lupa.cz",
+     "url": "https://www.lupa.cz/clanky/pohled-do-zakulisi-uniku-dat-190-tisic-pokusu-na-jediny-e-shop-za-mesic-hackeri-funguji-na-ai-steroidech/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+     "published_at": "2026-12-31T05:30:01Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Další hack ve finanční oblasti. Útočníci napadli Fidoo spravující firemní peníze",
+     "summary": "Fidoo hlásí neoprávněný přístup ke klientským datům. • Kvůli incidentu dočasně omezilo dostupnost některých služeb. • Klienty zároveň varuje před možnými podvodnými telefonáty a zprávami.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/dalsi-hack-ve-financni-oblasti-utocnici-napadli-fidoo-spravujici-firemni-penize/sc-3-a-245284/default.aspx",
+     "published_at": "2026-12-31T07:15:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "items": [
@@ -69,41 +101,6 @@
       "Lupa.cz",
       "iROZHLAS"
      ]
-    }
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "items": [
-    {
-     "category": "security",
-     "title": "S hackem se potýká také Zásilkovna. Varuje před podvodníky, kteří mohou zneužít uniklá data",
-     "summary": "Zásilkovna informovala zákazníky o kybernetickém útoku na globální systém jejího dodavatele. Incident se týká systému, ve kterém firma eviduje žádosti o pomoc se zásilkami z výdejních boxů. Neoprávněná osoba mohla získat jména zákazníků, jejich telefonní čísla, e-mailové adresy a čísla ...",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/s-hackem-se-potyka-take-zasilkovna-varuje-pred-podvodniky-kteri-mohou-zneuzit-unikla-data/sc-3-a-245235/default.aspx",
-     "published_at": "2026-12-28T09:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "Česká banka po kyberútoku vypla bankovnictví i platby. Unikla data zákazníků",
-     "summary": "Další tuzemská instituce musí řešit kybernetický útok, který má vliv na nefunkčnost některých služeb. J&T Banka musela v Česku a na Slovensku vypnout internetové a mobilní bankovnictví a zpracování odchozích plateb. Problémy podle zákazníků nastaly krátce po Štědrém dni a stále přetrvávají.",
-     "source": "Lupa.cz",
-     "url": "https://www.lupa.cz/aktuality/ceska-banka-po-kyberutoku-vypla-bankovnictvi-i-platby-unikla-data-zakazniku/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-27T21:49:44Z",
-     "coverage": [
-      "Lupa.cz",
-      "Živě.cz"
-     ]
-    },
-    {
-     "category": "security",
-     "title": "Postřehy z bezpečnosti: útoky na energetiku, zero-click a úniky dat",
-     "summary": "V dnešním díle se podíváme na AI agenty, kteří se vymkli kontrole, na kybernetický útok na polskou energetickou síť, falešnou blockchainovou firmu CITA Lab a kritickou zranitelnost v Keycloaku.",
-     "source": "Root.cz",
-     "url": "https://www.root.cz/clanky/postrehy-z-bezpecnosti-utoky-na-energetiku-zero-click-a-uniky-dat/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-     "published_at": "2026-12-27T23:00:10Z",
-     "coverage": []
     }
    ]
   }

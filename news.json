@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T12:12:44Z",
+ "generated_at": "2027-01-01T12:42:02Z",
  "days": [
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "category": "security",
+     "title": "Po Googlu čelil i Anthropic hackerskému útoku. Podle jeho šéfa se mu podařilo zabránit",
+     "summary": "Americká společnost Anthropic, která patří mezi hlavní hráče při vývoji umělé inteligence (AI), odvrátila pokus o hackerský útok na své systémy. Napsal to na sociální síti X generální ředitel firmy Dario Amodei. Jeho vyjádření se objevilo krátce poté, co společnost Google oznámila, že hackeři získali zdrojový kód dvou jejích modelů AI.",
+     "source": "iROZHLAS",
+     "url": "https://www.irozhlas.cz/veda-technologie/technologie/po-googlu-celil-i-anthropic-hackerskemu-utoku-podle-jeho-sefa-se-mu-podarilo_2612310900_dci",
+     "published_at": "2026-12-31T08:00:00Z",
+     "coverage": []
+    },
+    {
+     "category": "security",
+     "title": "Další hack ve finanční oblasti. Útočníci napadli Fidoo spravující firemní peníze",
+     "summary": "Fidoo hlásí neoprávněný přístup ke klientským datům. • Kvůli incidentu dočasně omezilo dostupnost některých služeb. • Klienty zároveň varuje před možnými podvodnými telefonáty a zprávami.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/dalsi-hack-ve-financni-oblasti-utocnici-napadli-fidoo-spravujici-firemni-penize/sc-3-a-245284/default.aspx",
+     "published_at": "2026-12-31T07:15:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Umělá inteligence nahrazuje člověka. V Japonsku z toho udělali slovo roku",
+     "summary": "Japonské nakladatelství Sanseidó, které vydává jeden z největších slovníků v zemi, vybralo jako slovo roku 2026 výraz gyurareru (ギュられる). Jde o internetový slang označující situaci, kdy člověka překoná, vytlačí nebo přímo nahradí umělá inteligence. Výraz se používá především v souvislosti s obavami, ...",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/umela-inteligence-nahrazuje-cloveka-v-japonsku-z-toho-udelali-slovo-roku/sc-3-a-245250/default.aspx",
+     "published_at": "2027-01-01T11:45:00Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "items": [
@@ -66,41 +98,6 @@
      "url": "https://www.irozhlas.cz/veda-technologie/technologie/kyberutoku-pribyva-ukradene-udaje-mohou-pote-poslouzit-pri-phishingovych-utocich_2612291130_ako",
      "published_at": "2026-12-29T10:30:00Z",
      "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "items": [
-    {
-     "category": "security",
-     "title": "S hackem se potýká také Zásilkovna. Varuje před podvodníky, kteří mohou zneužít uniklá data",
-     "summary": "Zásilkovna informovala zákazníky o kybernetickém útoku na globální systém jejího dodavatele. Incident se týká systému, ve kterém firma eviduje žádosti o pomoc se zásilkami z výdejních boxů. Neoprávněná osoba mohla získat jména zákazníků, jejich telefonní čísla, e-mailové adresy a čísla ...",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/s-hackem-se-potyka-take-zasilkovna-varuje-pred-podvodniky-kteri-mohou-zneuzit-unikla-data/sc-3-a-245235/default.aspx",
-     "published_at": "2026-12-28T09:45:00Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "Banky vypínají aplikace, Zásilkovna hlásí únik dat. Co se v Česku děje a mají se lidé útoků hackerů bát?",
-     "summary": "Během dvou měsíců zasáhly útoky banky, e-shopy, kryptoburzu i stát. K datům se hackeři často dostali oklikou přes dodavatele.",
-     "source": "CzechCrunch",
-     "url": "https://cc.cz/banky-vypinaji-aplikace-zasilkovna-hlasi-unik-dat-co-se-v-cesku-deje-a-maji-se-lide-utoku-hackeru-bat/",
-     "published_at": "2026-12-29T06:28:24Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "Platforma GoOut hlásí kybernetický útok. Útočník mohl získat osobní údaje, platební data ale neunikla",
-     "summary": "Kulturní platforma GoOut v pondělí oznámila, že v neděli 20. prosince čelila kybernetickému útoku, při němž došlo k porušení zabezpečení osobních údajů. Platforma sice zdůraznila, že neunikly žádné platební údaje, uživatele ale upozornila na to, že některé informace o nich se mohly do rukou útočníků dostat, a doporučila jim obezřetnost a změnu hesla.",
-     "source": "iROZHLAS",
-     "url": "https://www.irozhlas.cz/veda-technologie/technologie/platforma-goout-hlasi-kyberneticky-utok-utocnik-mohl-ziskat-osobni-udaje_2612282030_dns",
-     "published_at": "2026-12-28T19:30:00Z",
-     "coverage": [
-      "Lupa.cz",
-      "iROZHLAS"
-     ]
     }
    ]
   }

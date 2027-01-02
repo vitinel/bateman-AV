@@ -1,7 +1,39 @@
 {
  "version": 1,
- "generated_at": "2027-01-01T12:42:02Z",
+ "generated_at": "2027-01-02T11:22:48Z",
  "days": [
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "category": "crypto",
+     "title": "Binance po incidentu vypnula jednu z funkcí své kryptoměnové peněženky, kdy ji obnoví se neví",
+     "summary": "Kryptoměnová burza Binance pozastavila službu pro převody kryptoměn ve své digitální peněžence Binance Wallet poté, co její externí poskytovatel ohlásil bezpečnostní incident. Informovala o tom agentura Reuters. Ztráty způsobené hackerskými útoky na kryptoměnový sektor se v letošním roce více než ztrojnásobily a jsou rekordní.",
+     "source": "iROZHLAS",
+     "url": "https://www.irozhlas.cz/veda-technologie/technologie/binance-bezpecnostni-incident-vypnuti-penezenky_2701011538_tec",
+     "published_at": "2027-01-01T14:38:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Krásná ironie. AI revoluce žene firmy zpět k papíru, akcie Xeroxu letí ke hvězdám",
+     "summary": "Firmy se obávají kybernetických útoků využívajících umělou inteligenci. • Zaměstnanci dostávají pokyny důležité dokumenty tisknout. • Z nečekaného trendu těží výrobci tiskáren na burze.",
+     "source": "Živě.cz",
+     "url": "https://www.zive.cz/clanky/krasna-ironie-ai-revoluce-zene-firmy-zpet-k-papiru-akcie-xeroxu-leti-ke-hvezdam/sc-3-a-245256/default.aspx",
+     "published_at": "2027-01-01T12:45:00Z",
+     "coverage": []
+    },
+    {
+     "category": "ai",
+     "title": "Nástup AI může být jako renesance. Tedy érou moru, války, ale také Mony Lisy, naznačuje Nadella",
+     "summary": "Rok 2027 naznačí, kam lidstvo umělá inteligence zavede. Podle šéfa Microsoftu jsou možné různé scénáře. Inspiroval se dobou renesance.",
+     "source": "CzechCrunch",
+     "url": "https://cc.cz/nastup-ai-muze-byt-jako-renesance-tedy-erou-moru-valky-ale-take-mony-lisy-naznacuje-nadella/",
+     "published_at": "2027-01-02T08:12:42Z",
+     "coverage": []
+    }
+   ]
+  },
   {
    "date": "2027-01-01",
    "items": [
@@ -62,41 +94,6 @@
      "source": "Živě.cz",
      "url": "https://www.zive.cz/clanky/dalsi-hack-ve-financni-oblasti-utocnici-napadli-fidoo-spravujici-firemni-penize/sc-3-a-245284/default.aspx",
      "published_at": "2026-12-31T07:15:00Z",
-     "coverage": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "items": [
-    {
-     "category": "ai",
-     "title": "Googlu na Štědrý den ukradli kód modelů Gemini 4. Odmítá ale prozradit, jestli útočník získal i to nejcennější",
-     "summary": "Z testovacího cloudu Googlu zmizel kód dvou modelů Gemini 4. • Google neřekl, zda unikly i samotné váhy modelů. • S vahami by šlo snadno odstranit většinu bezpečnostních pojistek.",
-     "source": "Živě.cz",
-     "url": "https://www.zive.cz/clanky/google-kradez-modelu-gemini-4/sc-3-a-245265/default.aspx",
-     "published_at": "2026-12-29T19:42:00Z",
-     "coverage": [
-      "CzechCrunch",
-      "Živě.cz"
-     ]
-    },
-    {
-     "category": "tech",
-     "title": "KLDR letos ukradla při kyberútocích rekordních 6,95 miliardy dolarů, odhadl Soul",
-     "summary": "Severní Korea letos ukradla zahraničním firmám prostřednictvím kybernetických útoků virtuální aktiva za rekordních 6,95 miliardy USD (zhruba 159,8 miliardy Kč). S odkazem na zprávu jihokorejské Národní zpravodajské služby (NIS) to uvedla agentura Reuters.",
-     "source": "iROZHLAS",
-     "url": "https://www.irozhlas.cz/veda-technologie/technologie/kldr-letos-ukradla-pri-kyberutocich-rekordnich-695-miliardy-dolaru-odhadl-soul_2612291316_cen",
-     "published_at": "2026-12-29T12:16:00Z",
-     "coverage": []
-    },
-    {
-     "category": "security",
-     "title": "Kyberútoků přibývá. ‚Ukradené údaje mohou poté posloužit při phishingových útocích,‘ varuje expert",
-     "summary": "Zásilkovna, J&T Banka nebo Donio – nejen tyto firmy čelily v posledních dnech kybernetickým útokům. V některých případech se hackerům podařilo získat osobní údaje klientů. Podle ministerstva vnitra přitom může podobných incidentů do budoucna přibývat.",
-     "source": "iROZHLAS",
-     "url": "https://www.irozhlas.cz/veda-technologie/technologie/kyberutoku-pribyva-ukradene-udaje-mohou-pote-poslouzit-pri-phishingovych-utocich_2612291130_ako",
-     "published_at": "2026-12-29T10:30:00Z",
      "coverage": []
     }
    ]
